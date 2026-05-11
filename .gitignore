@@ -1,0 +1,10 @@
+runs/
+outputs/
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+*.pyo
+*.pyd
+*.pt
+*.bin
